@@ -16,7 +16,7 @@ function App() {
           target="_blank"
           rel="noopener noreferrer"
         >
-          React App Changes again again 101.1
+          React App
         </a> 
 
       <Tabs
